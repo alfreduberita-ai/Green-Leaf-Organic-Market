@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" rx="20" fill="#f5f9f0"/>
+  <path d="M110 100 L290 100 L265 205 Q200 225 135 205Z" fill="#277a3e"/>
+  <path d="M145 115 L160 195 M185 115 L190 205 M225 115 L220 205 M265 115 L250 195" stroke="#f5f9f0" stroke-width="5"/>
+  <path d="M150 100 Q200 15 250 100" fill="none" stroke="#805124" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="165" cy="80" r="23" fill="#e74c3c"/>
+  <path d="M165 57 Q150 40 145 55 Q160 55 165 63" fill="#277a3e"/>
+  <path d="M200 78 Q180 48 205 35 Q230 48 215 78Z" fill="#48a85c"/>
+  <path d="M240 82 Q220 55 245 42 Q270 55 255 85Z" fill="#f39c35"/>
+  <circle cx="200" cy="150" r="22" fill="#f5f9f0"/>
+  <path d="M190 150 L198 158 L212 140" fill="none" stroke="#277a3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="238" text-anchor="middle" font-size="17" font-weight="bold" fill="#277a3e">ORDER FRESH</text>
+</svg>
